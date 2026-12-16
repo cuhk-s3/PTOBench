@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.a
+.pytest_cache/
+.mypy_cache/
+
+# Local secrets & runtime artifacts
+.env
+*.env.local
+evaluator/.build/
+runs/
+snapshots/
+workspaces/
+build_output/
+.benchmark_outputs/
+.toolchain_build/
+*.log
+!modes/*/tests/fixtures/**/*.log
+*.pid
+*.lock
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

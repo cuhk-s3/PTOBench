@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "case_id": "deepseek_v4_flash_dspark.decode_layer_swa_demo",
+  "ref_output_cache": "ready",
+  "cpu_oracle_role": "one_time_ref_certification",
+  "timing_policy": {
+    "version": "ptobench-execution-boundary-opt-v1",
+    "timer_source": "external_cann_rts_referee_v1",
+    "input_upload": "outside_execution_window",
+    "initial_state_restore": "outside_execution_window",
+    "final_validation_readback": "outside_execution_window",
+    "required_execution_communication": "inside_execution_window"
+  },
+  "comparator_sha256": "df598df24e94cdd2c57b3088407ee680693e43e01a621eabcb9fb076009c92e0",
+  "tuning_identity": {
+    "source_sha256": "f0f535ebab7c901e17e433d867ccce3c50857eff6fb74bad11c99c7ce6ce4610",
+    "case_sha256": "687d376fb09045c96baa63f17a45dfec36bbb7642a4bb2387c7775993e759034",
+    "config_sha256": "bac082e36dc2bde34830dc8ff2f52824729a454370eb509d2046a4fc90e0797b",
+    "comparator_sha256": "df598df24e94cdd2c57b3088407ee680693e43e01a621eabcb9fb076009c92e0",
+    "environment_sha256": "41bf6f2f0dc07c3010d2410cc096d15d5e4defb10789deb3f483b5a525e58e16",
+    "tuning_policy_sha256": "00c781d1c3df4fd4385d12d7a1c91d62c14bf7cdf9fea52a4e0c9eb47c9a0891"
+  },
+  "tuning_evidence": "deepseek_v4_flash_dspark/decode_layer_swa_demo/ref_performance.json#fixtures"
+}

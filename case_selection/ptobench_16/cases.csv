@@ -1,0 +1,17 @@
+p16_index,p40_index,case_id,granularity,operator_categories,device_count,n_files,loc,n_editable_opts,latency_ms,baseline_cv_pct
+1,1,deepseek_v4_flash_mtp.sample_pro,operator-level,selection;elementwise,1,1,432,4,2.075,0.41
+2,4,deepseek_v4.moe_combine_pro,operator-level,reduction;indexing,1,1,71,4,1.004,1.27
+3,8,deepseek_v4.lm_head_tp2_pro,operator-level,matmul;communication,2,1,153,3,2.647,1.17
+4,11,deepseek_v4_flash_dspark.decode_hca_pro,subgraph-level,attention,1,8,1293,4,32.582,0.6
+5,12,deepseek_v4_flash_dspark.prefill_hca_pro,subgraph-level,matmul;attention;normalization,1,7,1283,4,11.217,5.99
+6,13,deepseek_v4.deepseek_v4_decode_swa,subgraph-level,matmul;attention;elementwise;indexing,1,5,974,4,10.708,0.23
+7,15,deepseek_v4.decode_indexer_pro,subgraph-level,matmul;normalization;softmax;selection;elementwise;indexing,1,2,503,4,2.466,2.48
+8,19,deepseek_v3_2.deepseek_v3_2_decode_front_scope3,subgraph-level,matmul;reduction;selection;elementwise;indexing,1,1,158,4,5.308,0.53
+9,24,deepseek_v4.prefill_moe_ep2_pro,subgraph-level,matmul;selection;elementwise;indexing;communication,2,7,804,3,11.004,0.5
+10,25,deepseek_v4_flash_dspark.lm_head_pro,subgraph-level,matmul;selection;communication,2,1,354,3,6.884,1.0
+11,26,deepseek_v4_flash_mtp.prefill_cp_csa_cp4_pro,subgraph-level,matmul;attention;normalization;selection;indexing;communication,4,11,2369,3,40.792,11.8
+12,29,deepseek_v4.prefill_moe_ep4_pro,subgraph-level,matmul;selection;elementwise;indexing;communication,4,7,804,3,11.765,0.69
+13,31,deepseek_v4_flash_mtp.prefill_cp_csa_cp8_pro,subgraph-level,matmul;attention;normalization;selection;indexing;communication,8,11,2323,3,51.11,12.27
+14,32,deepseek_v4.prefill_moe_ep8_pro,subgraph-level,matmul;selection;elementwise;indexing;communication,8,7,806,3,10.612,1.36
+15,36,qwen3_14b.prefill_fwd,model-level,matmul;attention;normalization;elementwise,1,2,1074,4,77.94,2.42
+16,39,deepseek_v4_flash_dspark.dspark_prefill_pro,model-level,matmul;attention;normalization;selection;indexing;communication,2,14,3694,3,96.509,0.97
