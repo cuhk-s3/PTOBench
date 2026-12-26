@@ -1,0 +1,13 @@
+# Minimal two-stage fresh-context relay workflow (shared B = 60 hardware actions)
+case: deepseek_v4_flash_mtp.sample_pro
+mode: two-stage
+optimizer:
+  id: two_stage_pi
+  backend: pi
+  profile: default
+output:
+  runs_root: ./runs
+  snapshots_root: ./snapshots
+budget:
+  max_hardware_actions: 60
+  finish_actions: 1

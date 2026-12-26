@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "case_id": "deepseek_v4_flash_dspark.dspark_drafter_flash",
+  "ref_output_cache": "ready",
+  "cpu_oracle_role": "one_time_ref_certification",
+  "timing_policy": {
+    "version": "ptobench-execution-boundary-opt-v1",
+    "timer_source": "external_cann_rts_referee_v1",
+    "input_upload": "outside_execution_window",
+    "initial_state_restore": "outside_execution_window",
+    "final_validation_readback": "outside_execution_window",
+    "required_execution_communication": "inside_execution_window"
+  },
+  "comparator_sha256": "e135635d0ef2bab86055194de1e5db02d014746b3c5893fcbd164470cc3c188d",
+  "tuning_identity": {
+    "source_sha256": "7161b82b4d50dc8283cbfb02197d3b6c9ab2a81229f3ca7aca9b9ebb14adf4c3",
+    "case_sha256": "7467cd1f184291a0a3c27b89568863ad53732f0ed8c722c98fcc03c658c6632b",
+    "config_sha256": "36bcc2cf03e772c9ee19ac72405bcea3a1f393a094b631d487ceda01281624f4",
+    "comparator_sha256": "e135635d0ef2bab86055194de1e5db02d014746b3c5893fcbd164470cc3c188d",
+    "environment_sha256": "9ed7415a5eb4815c1a5182fa71dc384cc90ef9f0fc213cca01c950f512e8a7df",
+    "tuning_policy_sha256": "b4013b70100d87231ae491f04466c3f346698dd711cc71b06f3ffec86fd19f74"
+  },
+  "tuning_evidence": "deepseek_v4_flash_dspark/dspark_drafter_flash/ref_performance.json#fixtures"
+}
